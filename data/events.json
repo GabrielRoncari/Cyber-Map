@@ -277,6 +277,24 @@
       }
     },
     {
+      "name": "1º Capture The Flag (CTF) exclusivo para mulheres – Hackers do Bem",
+      "calendarLabel": "CTF Hackers do Bem",
+      "type": "ctf",
+      "organizer": "institution",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "venue": "Universidade de São Paulo",
+      "startDate": "2026-04-04",
+      "endDate": "2026-04-05",
+      "description": "O Programa Hackers do Bem promove o primeiro CTF exclusivo para mulheres na USP.",
+      "links": {
+        "site": "https://ctfparaelas.hackersdobem.org.br/",
+        "tickets": "https://ctfparaelas.hackersdobem.org.br/"
+      }
+    },
+    {
       "name": "0xE Hacker Conference 2026",
       "calendarLabel": "0xE Hacker Conf",
       "type": "conference",
@@ -726,6 +744,24 @@
       }
     },
     {
+      "name": "Treinamento Segurança Ofensiva",
+      "calendarLabel": "Treinamento ISACA",
+      "type": "workshop",
+      "organizer": "institution",
+      "city": "Belo Horizonte",
+      "state": "mg",
+      "lat": -19.9102,
+      "lon": -43.9266,
+      "venue": "Treinamento Online a partir da Sede ISACA BH",
+      "startDate": "2026-06-20",
+      "endDate": "2026-06-27",
+      "description": "Treinamento hands-on de segurança ofensiva e Red Team promovido pelo Capítulo ISACA BH.",
+      "links": {
+        "site": "https://www.sympla.com.br/evento/treinamento-seguranca-ofensiva/3453640",
+        "tickets": "https://www.sympla.com.br/evento/treinamento-seguranca-ofensiva/3453640"
+      }
+    },
+    {
       "name": "Cybersecurity Summit Rio 2026",
       "calendarLabel": "Cyber Summit Rio",
       "type": "conference",
@@ -740,6 +776,23 @@
       "description": "Quarta edição do Cybersecurity Summit Rio conectando segurança, tecnologia e negócios.",
       "links": {
         "tickets": "https://www.sympla.com.br/evento/cybersecurity-summit-rio-2026/3438685"
+      }
+    },
+    {
+      "name": "MBConf 2026. 1",
+      "calendarLabel": "MBConf 2026",
+      "type": "conference",
+      "organizer": "community",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "venue": "Vila Olímpia",
+      "startDate": "2026-07-03",
+      "description": "Um evento presencial, gratuito, realizado em São Paulo, focado em cibersegurança prática.",
+      "links": {
+        "site": "http://www.mentebinaria.org.br/",
+        "tickets": "https://www.even3.com.br/mbconf-2026-1-749778/"
       }
     },
     {
@@ -1858,6 +1911,24 @@
       }
     },
     {
+      "name": "IV Workshop Internacional de Cibersegurança: IA e o Futuro da Tecnologia",
+      "calendarLabel": "IWCS 2026-S2",
+      "type": "workshop",
+      "organizer": "institution",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "venue": "Alameda Campinas 463, 13º andar. São Paulo SP",
+      "startDate": "2026-12-05",
+      "description": "Workshop Internacional de Cibersegurança abordando IA e o Futuro da Tecnologia na Faculdade IBPTECH.",
+      "links": {
+        "site": "https://cyberconfedu.com/",
+        "tickets": "https://cyberconfedu.com/",
+        "youtube": "http://www.youtube.com/@tvfaculdadeibptech"
+      }
+    },
+    {
       "name": "GTS 41 e GTER 55 (Semana de Infraestrutura da Internet)",
       "calendarLabel": "GTS 41 / GTER 55",
       "type": "conference",
@@ -1889,6 +1960,23 @@
       "links": {
         "site": "https://dpgconference.com.br/",
         "tickets": "https://cursos.dataprivacy.com.br/front/detalhes/340/dpgc-2026"
+      }
+    },
+    {
+      "name": "CIAISD 2026",
+      "calendarLabel": "CIAISD 2026",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "Novo Hamburgo",
+      "state": "rs",
+      "lat": -29.6875,
+      "lon": -51.1328,
+      "venue": "Centro de Inovação e Tecnologia (CIT) de Novo Hamburgo",
+      "startDate": "2026-12-10",
+      "description": "Conferência de Inteligência Artificial, Inovação e Segurança Digital em Novo Hamburgo.",
+      "links": {
+        "site": "https://brasilinovador.com.br/ciaisd-2026-reune-lideres-em-novo-hamburgo-para-debater-inteligencia-artificial-e-seguranca-digital/",
+        "tickets": "https://luma.com/ciw6zlh2"
       }
     },
     {
@@ -1956,6 +2044,24 @@
         "site": "https://secopssummit.com.br/",
         "tickets": "https://sigevent.pro/ard/ingressos/br/562/inicial",
         "youtube": "https://www.youtube.com/@SecOpsTV"
+      }
+    },
+    {
+      "name": "Security Leaders Brasília 2027",
+      "calendarLabel": "Security Leaders",
+      "type": "conference",
+      "organizer": "company",
+      "city": "Brasília",
+      "state": "df",
+      "lat": -15.7795,
+      "lon": -47.9297,
+      "venue": "Windsor Plaza Brasilia Hotel",
+      "startDate": "2027-03-10",
+      "description": "Encontro transformador para líderes de Segurança da Informação e Cibersegurança em Brasília.",
+      "links": {
+        "site": "https://securityleaders.com.br/eventos/security-leaders-brasilia-2027/",
+        "tickets": "https://checkout.securityleaders.com.br/",
+        "youtube": "https://youtu.be/CnUtUy4kGGk?si=ABoqmKv0FRYBChJ4"
       }
     },
     {
@@ -2230,6 +2336,24 @@
       "description": "Próxima edição da Security BSides Brasília.",
       "links": {
         "site": "https://bsidesbsb.com/"
+      }
+    },
+    {
+      "name": "CS4CA LATAM Summit",
+      "calendarLabel": "CS4CA LATAM",
+      "type": "conference",
+      "organizer": "company",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "startDate": "2027-10-26",
+      "endDate": "2027-10-27",
+      "description": "CS4CA LATAM is an exclusive platform for IT & OT security leaders in critical industries.",
+      "links": {
+        "site": "https://latam.cs4ca.com/",
+        "twitter": "https://twitter.com/QGMedia_tech",
+        "youtube": "https://www.youtube.com/channel/UCsLWRXjGzJ2RXQlmRlOoFPQ/videos"
       }
     },
     {
