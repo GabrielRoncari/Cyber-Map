@@ -105,6 +105,23 @@
       }
     },
     {
+      "name": "Antecipando o novo cenário de cibersegurança nos bancos",
+      "calendarLabel": "ProsaTech BDMG",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "Belo Horizonte",
+      "state": "mg",
+      "lat": -19.9102,
+      "lon": -43.9266,
+      "venue": "Banco BDMG",
+      "startDate": "2026-03-03",
+      "description": "Encontro do BDMG sobre mudanças nas resoluções do Banco Central e impactos de tecnologias na segurança.",
+      "links": {
+        "site": "https://www.sympla.com.br/evento/antecipando-o-novo-cenario-de-ciberseguranca-nos-bancos/3302833",
+        "tickets": "https://www.sympla.com.br/evento/antecipando-o-novo-cenario-de-ciberseguranca-nos-bancos/3302833"
+      }
+    },
+    {
       "name": "Security Leaders Brasília 2026",
       "calendarLabel": "Security Leaders",
       "type": "conference",
@@ -1125,6 +1142,22 @@
       }
     },
     {
+      "name": "26ª edição do Simpósio Brasileiro de Cibersegurança (SBSeg 2026)",
+      "calendarLabel": "SBSeg 2026",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "Campinas",
+      "state": "sp",
+      "lat": -22.9053,
+      "lon": -47.0659,
+      "startDate": "2026-09-01",
+      "endDate": "2026-09-04",
+      "description": "Simpósio Brasileiro de Cibersegurança reunindo pesquisas e soluções na área.",
+      "links": {
+        "site": "https://www.rnp.br/category/seguranca-da-informacao/"
+      }
+    },
+    {
       "name": "Meetup de Cibersegurança Hack in Brasil - 03/09/2026",
       "calendarLabel": "HiB Meetup 03/09",
       "type": "meetup",
@@ -1207,6 +1240,23 @@
       "description": "Maior congresso e feira de negócios de cibersegurança do Hemisfério Sul.",
       "links": {
         "site": "https://www.mindthesec.com.br/"
+      }
+    },
+    {
+      "name": "5º Encontro de Encarregados de Dados das IES",
+      "calendarLabel": "Encontro IES LGPD",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "Rio de Janeiro",
+      "state": "rj",
+      "lat": -22.9129,
+      "lon": -43.2003,
+      "venue": "IMPA",
+      "startDate": "2026-09-16",
+      "endDate": "2026-09-18",
+      "description": "Evento promovido pela RNP e parceiros para debater desafios da IA para proteção de dados.",
+      "links": {
+        "site": "https://www.rnp.br/category/seguranca-da-informacao/"
       }
     },
     {
@@ -1997,6 +2047,22 @@
       }
     },
     {
+      "name": "Hack Brasil 2026",
+      "calendarLabel": "Hack Brasil",
+      "type": "ctf",
+      "organizer": "community",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "venue": "FMUSP (Faculdade de Medicina da USP)",
+      "startDate": "2026-12-12",
+      "description": "Hackathon nacional com final presencial na FMUSP em São Paulo.",
+      "links": {
+        "site": "https://hackbrasil.com/"
+      }
+    },
+    {
       "name": "DPOday 2027",
       "calendarLabel": "DPOday 2027",
       "type": "conference",
@@ -2250,6 +2316,20 @@
       }
     },
     {
+      "name": "Conferência Gartner Cibersegurança & Gestão de Risco 2027",
+      "calendarLabel": "Gartner SP",
+      "type": "conference",
+      "organizer": "company",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "venue": "Sheraton São Paulo WTC Hotel",
+      "startDate": "2027-08-03",
+      "endDate": "2027-08-04",
+      "description": "Conferência Gartner Cibersegurança & Gestão de Risco no Sheraton São Paulo WTC Hotel."
+    },
+    {
       "name": "BXSEC 2027",
       "calendarLabel": "BXSEC 2027",
       "type": "conference",
@@ -2262,6 +2342,23 @@
       "description": "Próxima edição da BXSEC Security Conference, em Santos.",
       "links": {
         "site": "https://bxsec.org/"
+      }
+    },
+    {
+      "name": "BSides Fortaleza 2027",
+      "calendarLabel": "BSides Fortaleza",
+      "type": "conference",
+      "organizer": "community",
+      "city": "Fortaleza",
+      "state": "ce",
+      "lat": -3.7166,
+      "lon": -38.5423,
+      "venue": "Local a definir",
+      "startDate": "2027-08-21",
+      "description": "O calendário oficial da BSides Global Community confirma o BSides Fortaleza para 21 de agosto de 2027, presencialmente em Fortaleza.",
+      "links": {
+        "site": "https://baiaotech.org/eventos/bsides-fortaleza-2027/",
+        "tickets": "https://baiaotech.org/eventos/bsides-fortaleza-2027/"
       }
     },
     {
