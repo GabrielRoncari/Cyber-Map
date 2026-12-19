@@ -1,6 +1,23 @@
 {
   "events": [
     {
+      "name": "CISO Advisor CyberBriefing",
+      "calendarLabel": "CISO CyberBriefing",
+      "type": "conference",
+      "organizer": "company",
+      "city": "Campinas",
+      "state": "sp",
+      "lat": -22.9053,
+      "lon": -47.0659,
+      "venue": "Hotel 4 Estrelas Campinas",
+      "startDate": "2026-01-28",
+      "description": "Encontro estratégico exclusivo para líderes de cibersegurança e tecnologia sobre tendências globais.",
+      "links": {
+        "site": "https://doity.com.br/ciso-advisor-cyberbriefing",
+        "tickets": "https://doity.com.br/ciso-advisor-cyberbriefing"
+      }
+    },
+    {
       "name": "Oxum Hacker Conference 2026",
       "calendarLabel": "Oxum Hacker Conf",
       "type": "conference",
@@ -46,6 +63,22 @@
       "description": "Evento tradicional voltado para conscientizar os usuários finais sobre segurança na Internet."
     },
     {
+      "name": "Dia da Internet Segura 2026 #SID2026",
+      "calendarLabel": "SID2026",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "Brasília",
+      "state": "df",
+      "lat": -15.7795,
+      "lon": -47.9297,
+      "startDate": "2026-02-10",
+      "endDate": "2026-02-11",
+      "description": "Edição brasileira do Safer Internet Day focada em segurança na internet.",
+      "links": {
+        "site": "https://www.diadainternetsegura.org.br/"
+      }
+    },
+    {
       "name": "CWB Sec",
       "calendarLabel": "CWB Sec",
       "type": "conference",
@@ -58,6 +91,23 @@
       "description": "Encontro de segurança da informação em Curitiba.",
       "links": {
         "site": "https://ciberlatam.com/pt/recursos/eventos"
+      }
+    },
+    {
+      "name": "Cibersegurança Por dentro da mentalidade Hacker",
+      "calendarLabel": "Mentalidade Hacker",
+      "type": "workshop",
+      "organizer": "company",
+      "city": "Ponta Grossa",
+      "state": "pr",
+      "lat": -25.0916,
+      "lon": -50.1668,
+      "venue": "Estação Hub",
+      "startDate": "2026-02-20",
+      "description": "Abordagem prática e estratégica sobre segurança da informação, riscos digitais e prevenção corporativa.",
+      "links": {
+        "site": "https://www.sympla.com.br/evento/ciberseguranca-por-dentro-da-mentalidade-hacker/3307243",
+        "tickets": "https://www.sympla.com.br/evento/ciberseguranca-por-dentro-da-mentalidade-hacker/3307243"
       }
     },
     {
@@ -105,6 +155,23 @@
       }
     },
     {
+      "name": "Antecipando o novo cenário de cibersegurança nos bancos",
+      "calendarLabel": "ProsaTech BDMG",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "Belo Horizonte",
+      "state": "mg",
+      "lat": -19.9102,
+      "lon": -43.9266,
+      "venue": "Banco BDMG",
+      "startDate": "2026-03-03",
+      "description": "Encontro do BDMG sobre mudanças nas resoluções do Banco Central e impactos de tecnologias na segurança.",
+      "links": {
+        "site": "https://www.sympla.com.br/evento/antecipando-o-novo-cenario-de-ciberseguranca-nos-bancos/3302833",
+        "tickets": "https://www.sympla.com.br/evento/antecipando-o-novo-cenario-de-ciberseguranca-nos-bancos/3302833"
+      }
+    },
+    {
       "name": "Security Leaders Brasília 2026",
       "calendarLabel": "Security Leaders",
       "type": "conference",
@@ -131,6 +198,22 @@
       "description": "A 3ª edição do Hack In Cariri traz palestras e um grande CTF presencial no Ceará.",
       "links": {
         "tickets": "https://www.sympla.com.br/evento/hack-in-cariri-3-edicao/3144978"
+      }
+    },
+    {
+      "name": "Encontro da Comunidade do projeto Hanna",
+      "calendarLabel": "Encontro Hanna",
+      "type": "meetup",
+      "organizer": "community",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "venue": "Garoa Hacker Clube, Rua Pascoal Bianco, 48 - Pinheiros, São Paulo",
+      "startDate": "2026-03-07",
+      "description": "Encontro da comunidade do projeto Hanna no Garoa Hacker Clube.",
+      "links": {
+        "site": "https://www.projetohanna.com/"
       }
     },
     {
@@ -199,6 +282,22 @@
       "description": "3ª edição do congresso de prevenção a fraudes, segurança cibernética e bancária da Febraban.",
       "links": {
         "site": "https://febrabantech.febraban.org.br/febrabansec"
+      }
+    },
+    {
+      "name": "1º Encontro da Rede PB Digital - 2026",
+      "calendarLabel": "Rede PB Digital",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "João Pessoa",
+      "state": "pb",
+      "lat": -7.1151,
+      "lon": -34.8641,
+      "venue": "Auditório do SEBRAE",
+      "startDate": "2026-03-18",
+      "description": "Encontro sobre governança, proteção de dados e segurança da informação no setor público.",
+      "links": {
+        "tickets": "https://doity.com.br/1-encontro-da-rede-pb-digital--2026"
       }
     },
     {
@@ -643,6 +742,20 @@
       }
     },
     {
+      "name": "Conferência Cyber Quantum 2026",
+      "calendarLabel": "Cyber Quantum",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "Brasília",
+      "state": "df",
+      "lat": -15.7795,
+      "lon": -47.9297,
+      "venue": "auditório do Ministério Público Militar (MPM)",
+      "startDate": "2026-05-27",
+      "endDate": "2026-05-28",
+      "description": "Conferência sobre segurança cibernética na era quântica e inteligência artificial."
+    },
+    {
       "name": "DunaSec 2026",
       "calendarLabel": "DunaSec 2026",
       "type": "conference",
@@ -863,6 +976,18 @@
       }
     },
     {
+      "name": "BSides Porto Alegre",
+      "calendarLabel": "BSides POA",
+      "type": "conference",
+      "organizer": "community",
+      "city": "Porto Alegre",
+      "state": "rs",
+      "lat": -30.0318,
+      "lon": -51.2065,
+      "startDate": "2026-07-25",
+      "description": "Edição gaúcha da conferência Security BSides."
+    },
+    {
       "name": "GloboSec Week 2026",
       "calendarLabel": "GloboSec Week",
       "type": "workshop",
@@ -894,6 +1019,19 @@
       "links": {
         "site": "https://forum.cert.br/"
       }
+    },
+    {
+      "name": "14º Fórum Brasileiro de CSIRTs e 7º Workshop MISP",
+      "calendarLabel": "Fórum CSIRTs",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "Brasília",
+      "state": "df",
+      "lat": -15.7795,
+      "lon": -47.9297,
+      "startDate": "2026-07-28",
+      "endDate": "2026-07-30",
+      "description": "Encontro técnico de equipes de resposta a incidentes e analistas MISP."
     },
     {
       "name": "Gartner Security & Risk Management Summit",
@@ -943,6 +1081,19 @@
         "facebook": "https://www.facebook.com/SecLeaders",
         "linkedin": "https://www.linkedin.com/showcase/security-leaders/"
       }
+    },
+    {
+      "name": "COPS/OSINTOMATICO",
+      "calendarLabel": "COPS OSINT",
+      "type": "conference",
+      "organizer": "community",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "startDate": "2026-08-13",
+      "endDate": "2026-08-15",
+      "description": "Evento voltado a inteligência de fontes abertas (OSINT) e investigações."
     },
     {
       "name": "Security BSides Fortaleza 2026",
@@ -1125,6 +1276,22 @@
       }
     },
     {
+      "name": "26ª edição do Simpósio Brasileiro de Cibersegurança (SBSeg 2026)",
+      "calendarLabel": "SBSeg 2026",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "Campinas",
+      "state": "sp",
+      "lat": -22.9053,
+      "lon": -47.0659,
+      "startDate": "2026-09-01",
+      "endDate": "2026-09-04",
+      "description": "Simpósio Brasileiro de Cibersegurança reunindo pesquisas e soluções na área.",
+      "links": {
+        "site": "https://www.rnp.br/category/seguranca-da-informacao/"
+      }
+    },
+    {
       "name": "Meetup de Cibersegurança Hack in Brasil - 03/09/2026",
       "calendarLabel": "HiB Meetup 03/09",
       "type": "meetup",
@@ -1139,6 +1306,23 @@
       "links": {
         "site": "https://hackinbrasil.com.br/meetup-03-09-2026/",
         "instagram": "https://www.instagram.com/hackinbrasil/"
+      }
+    },
+    {
+      "name": "CyberSecGO 2026",
+      "calendarLabel": "CyberSecGO",
+      "type": "conference",
+      "organizer": "company",
+      "city": "Goiânia",
+      "state": "go",
+      "lat": -16.6864,
+      "lon": -49.2643,
+      "venue": "Centro de Convenções Goiânia",
+      "startDate": "2026-09-03",
+      "endDate": "2026-09-04",
+      "description": "Congresso de cibersegurança, IA e proteção digital no Centro de Convenções Goiânia.",
+      "links": {
+        "site": "https://goyaz.com.br/cybersecgo-2026-reune-especialistas-para-discutir-ciberseguranca-ia-e-protecao-digital-em-goiania/"
       }
     },
     {
@@ -1207,6 +1391,23 @@
       "description": "Maior congresso e feira de negócios de cibersegurança do Hemisfério Sul.",
       "links": {
         "site": "https://www.mindthesec.com.br/"
+      }
+    },
+    {
+      "name": "5º Encontro de Encarregados de Dados das IES",
+      "calendarLabel": "Encontro IES LGPD",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "Rio de Janeiro",
+      "state": "rj",
+      "lat": -22.9129,
+      "lon": -43.2003,
+      "venue": "IMPA",
+      "startDate": "2026-09-16",
+      "endDate": "2026-09-18",
+      "description": "Evento promovido pela RNP e parceiros para debater desafios da IA para proteção de dados.",
+      "links": {
+        "site": "https://www.rnp.br/category/seguranca-da-informacao/"
       }
     },
     {
@@ -1345,6 +1546,19 @@
       "links": {
         "site": "https://humanconf.com/"
       }
+    },
+    {
+      "name": "Global Risk Meeting",
+      "calendarLabel": "Global Risk",
+      "type": "conference",
+      "organizer": "company",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "startDate": "2026-09-28",
+      "endDate": "2026-09-29",
+      "description": "Encontro sobre gestão de riscos corporativos e segurança."
     },
     {
       "name": "Oportunidades de cybersecurity no setor financeiro",
@@ -1570,6 +1784,19 @@
       }
     },
     {
+      "name": "H2HC (Hackers to Hackers Conference)",
+      "calendarLabel": "H2HC",
+      "type": "conference",
+      "organizer": "community",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "description": "H2HC (Hackers to Hackers Conference) 24–25 Oct 2026 · São Paulo"
+    },
+    {
       "name": "CS4CA LATAM Summit",
       "calendarLabel": "CS4CA LATAM",
       "type": "conference",
@@ -1667,6 +1894,34 @@
       "links": {
         "tickets": "https://www.even3.com.br/echo-evento-de-conexoes-hackin-e-operacoes-em-seguranca-788397/",
         "site": "https://baiaotech.org/eventos/echo-larsec-ufba-2026/"
+      }
+    },
+    {
+      "name": "8.8 Brasil",
+      "calendarLabel": "8.8 Brasil",
+      "type": "conference",
+      "organizer": "community",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "startDate": "2026-10-30",
+      "endDate": "2026-10-31",
+      "description": "Conferência internacional de segurança defensiva e ofensiva originária do Chile."
+    },
+    {
+      "name": "H2HC 2026",
+      "calendarLabel": "H2HC",
+      "type": "conference",
+      "organizer": "community",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "startDate": "2026-11-01",
+      "description": "Hackers to Hackers Conference realizada em São Paulo.",
+      "links": {
+        "site": "https://eventos.justcyber.com.br/"
       }
     },
     {
@@ -1929,6 +2184,31 @@
       }
     },
     {
+      "name": "307 Temporary Security Conference (307c)",
+      "calendarLabel": "307c",
+      "type": "conference",
+      "organizer": "community",
+      "city": "Goiânia",
+      "state": "go",
+      "lat": -16.6864,
+      "lon": -49.2643,
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
+      "description": "Conferência de segurança da informação e hacking em Goiânia."
+    },
+    {
+      "name": "BSides Porto Seguro",
+      "calendarLabel": "BSides PS",
+      "type": "conference",
+      "organizer": "community",
+      "city": "Porto Seguro",
+      "state": "ba",
+      "lat": -16.4435,
+      "lon": -39.0643,
+      "startDate": "2026-12-05",
+      "description": "Security BSides em Porto Seguro."
+    },
+    {
       "name": "GTS 41 e GTER 55 (Semana de Infraestrutura da Internet)",
       "calendarLabel": "GTS 41 / GTER 55",
       "type": "conference",
@@ -1997,6 +2277,22 @@
       }
     },
     {
+      "name": "Hack Brasil 2026",
+      "calendarLabel": "Hack Brasil",
+      "type": "ctf",
+      "organizer": "community",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "venue": "FMUSP (Faculdade de Medicina da USP)",
+      "startDate": "2026-12-12",
+      "description": "Hackathon nacional com final presencial na FMUSP em São Paulo.",
+      "links": {
+        "site": "https://hackbrasil.com/"
+      }
+    },
+    {
       "name": "DPOday 2027",
       "calendarLabel": "DPOday 2027",
       "type": "conference",
@@ -2025,6 +2321,23 @@
         "site": "https://axesec.cc/pages/oxum/",
         "tickets": "https://www.sympla.com.br/evento/oxum-hacker-conference-2027/3585321",
         "instagram": "https://www.instagram.com/oxumhc"
+      }
+    },
+    {
+      "name": "CISO GOV 2027 · Fórum Nacional dos CISOs Brasileiros",
+      "calendarLabel": "CISO GOV",
+      "type": "conference",
+      "organizer": "company",
+      "city": "Brasília",
+      "state": "df",
+      "lat": -15.7795,
+      "lon": -47.9297,
+      "venue": "Brasília, Distrito Federal (local a confirmar)",
+      "startDate": "2027-02-23",
+      "endDate": "2027-02-24",
+      "description": "Fórum independente e multimarcas que reúne CISOs, DSIs, CIOs e lideranças de risco e governança dos três Poderes.",
+      "links": {
+        "site": "https://cisobrasil.com.br/cisogov/"
       }
     },
     {
@@ -2233,6 +2546,23 @@
       }
     },
     {
+      "name": "ExpoSec 2027",
+      "calendarLabel": "ExpoSec 2027",
+      "type": "conference",
+      "organizer": "company",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "venue": "São Paulo Expo",
+      "startDate": "2027-06-08",
+      "endDate": "2027-06-10",
+      "description": "Feira de tecnologia de segurança organizada pela Fiera Milano Brasil com a ABESE.",
+      "links": {
+        "site": "https://exposec.tmp.br/"
+      }
+    },
+    {
       "name": "CyberSecFest São Paulo 2027",
       "calendarLabel": "CyberSecFest SP",
       "type": "conference",
@@ -2247,6 +2577,22 @@
       "links": {
         "site": "https://www.devopsbootcamp.net/cybersecfest-saopaulo",
         "tickets": "https://www.sympla.com.br/evento/cybersecfest-sao-paulo-edicao-2026/3223548"
+      }
+    },
+    {
+      "name": "Gartner Cybersecurity & Risk Management Summit 2027",
+      "calendarLabel": "Gartner Summit",
+      "type": "conference",
+      "organizer": "company",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "startDate": "2027-08-03",
+      "endDate": "2027-08-04",
+      "description": "Reúne mais de 700 CISOs e líderes de cibersegurança, com análises sobre IA, resiliência e governança.",
+      "links": {
+        "site": "https://www.gartner.com/pt-br/conferences/la/security-risk-management-brazil"
       }
     },
     {
@@ -2265,6 +2611,23 @@
       }
     },
     {
+      "name": "BSides Fortaleza 2027",
+      "calendarLabel": "BSides Fortaleza",
+      "type": "conference",
+      "organizer": "community",
+      "city": "Fortaleza",
+      "state": "ce",
+      "lat": -3.7166,
+      "lon": -38.5423,
+      "venue": "Local a definir",
+      "startDate": "2027-08-21",
+      "description": "O calendário oficial da BSides Global Community confirma o BSides Fortaleza para 21 de agosto de 2027, presencialmente em Fortaleza.",
+      "links": {
+        "site": "https://baiaotech.org/eventos/bsides-fortaleza-2027/",
+        "tickets": "https://baiaotech.org/eventos/bsides-fortaleza-2027/"
+      }
+    },
+    {
       "name": "Hack'a Valley Security Conference 2027",
       "calendarLabel": "Hack'a Valley 27",
       "type": "conference",
@@ -2277,6 +2640,23 @@
       "description": "Próxima edição da conferência de segurança do Vale do Paraíba.",
       "links": {
         "site": "https://hackavalley.com.br/"
+      }
+    },
+    {
+      "name": "Mind The Sec 2027",
+      "calendarLabel": "Mind The Sec",
+      "type": "conference",
+      "organizer": "company",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "venue": "Transamerica Expo Center, Santo Amaro, São Paulo - SP",
+      "startDate": "2027-09-14",
+      "endDate": "2027-09-16",
+      "description": "O maior e mais qualificado evento de cibersegurança da América Latina, agora parte do Black Hat.",
+      "links": {
+        "site": "https://www.mindthesec.com.br/"
       }
     },
     {
