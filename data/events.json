@@ -1997,6 +1997,22 @@
       }
     },
     {
+      "name": "Intro ao Car Hacking - Como é possivel fazer do carro o seu Joystick",
+      "calendarLabel": "Car Hacking LHC",
+      "type": "workshop",
+      "organizer": "community",
+      "city": "Campinas",
+      "state": "sp",
+      "lat": -22.9053,
+      "lon": -47.0659,
+      "venue": "Laboratório Hacker de Campinas Rua Araribóia, 121 Ponte Preta, Campinas - SP 13041-350",
+      "startDate": "2027-01-23",
+      "description": "Introdução ao car hacking no Laboratório Hacker de Campinas.",
+      "links": {
+        "site": "https://lhc.net.br/"
+      }
+    },
+    {
       "name": "DPOday 2027",
       "calendarLabel": "DPOday 2027",
       "type": "conference",
@@ -2025,6 +2041,38 @@
         "site": "https://axesec.cc/pages/oxum/",
         "tickets": "https://www.sympla.com.br/evento/oxum-hacker-conference-2027/3585321",
         "instagram": "https://www.instagram.com/oxumhc"
+      }
+    },
+    {
+      "name": "DEF CON Rio de Janeiro - Fevereiro de 2027",
+      "calendarLabel": "DEF CON RJ",
+      "type": "meetup",
+      "organizer": "community",
+      "city": "Rio de Janeiro",
+      "state": "rj",
+      "lat": -22.9129,
+      "lon": -43.2003,
+      "startDate": "2027-02-01",
+      "description": "Encontro mensal gratuito e aberto com palestras, demos, CTF e cultura hacker.",
+      "links": {
+        "site": "https://defconrj.com.br/"
+      }
+    },
+    {
+      "name": "CISO GOV 2027 · Fórum Nacional dos CISOs Brasileiros",
+      "calendarLabel": "CISO GOV",
+      "type": "conference",
+      "organizer": "company",
+      "city": "Brasília",
+      "state": "df",
+      "lat": -15.7795,
+      "lon": -47.9297,
+      "venue": "Brasília, Distrito Federal (local a confirmar)",
+      "startDate": "2027-02-23",
+      "endDate": "2027-02-24",
+      "description": "Fórum independente e multimarcas que reúne CISOs, DSIs, CIOs e lideranças de risco e governança dos três Poderes.",
+      "links": {
+        "site": "https://cisobrasil.com.br/cisogov/"
       }
     },
     {
@@ -2127,6 +2175,23 @@
       "description": "Próxima edição do DunaSec, evento de cibersegurança de Natal.",
       "links": {
         "site": "https://dunasec.com.br/"
+      }
+    },
+    {
+      "name": "GHC 2027 — GYN Hacker Conference",
+      "calendarLabel": "GHC 2027",
+      "type": "conference",
+      "organizer": "community",
+      "city": "Goiânia",
+      "state": "go",
+      "lat": -16.6864,
+      "lon": -49.2643,
+      "venue": "Goiânia — local a anunciar",
+      "startDate": "2027-04-17",
+      "description": "2ª edição da GYN Hacker Conference: talks técnicas, CTF, workshops e networking.",
+      "links": {
+        "site": "https://gynhc.com.br/",
+        "tickets": "https://hubconnecteventos.com.br/evento/ghc2027?utm_source=gynhc&utm_medium=site&utm_campaign=ghc2027"
       }
     },
     {
@@ -2250,6 +2315,23 @@
       }
     },
     {
+      "name": "Conferência Gartner Cibersegurança & Gestão de Risco 2027",
+      "calendarLabel": "Gartner Ciber",
+      "type": "conference",
+      "organizer": "company",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "venue": "Sheraton São Paulo WTC Hotel",
+      "startDate": "2027-08-03",
+      "endDate": "2027-08-04",
+      "description": "Conferência de cibersegurança e gestão de risco do Gartner no Sheraton São Paulo WTC Hotel.",
+      "links": {
+        "site": "https://eventos.justcyber.com.br/"
+      }
+    },
+    {
       "name": "BXSEC 2027",
       "calendarLabel": "BXSEC 2027",
       "type": "conference",
@@ -2265,6 +2347,22 @@
       }
     },
     {
+      "name": "BSides Fortaleza 2027",
+      "calendarLabel": "BSides Fortaleza",
+      "type": "conference",
+      "organizer": "community",
+      "city": "Fortaleza",
+      "state": "ce",
+      "lat": -3.7166,
+      "lon": -38.5423,
+      "venue": "Local a definir",
+      "startDate": "2027-08-21",
+      "description": "Conferência comunitária dedicada à segurança da informação e pesquisa técnica.",
+      "links": {
+        "site": "https://baiaotech.org/eventos/bsides-fortaleza-2027/"
+      }
+    },
+    {
       "name": "Hack'a Valley Security Conference 2027",
       "calendarLabel": "Hack'a Valley 27",
       "type": "conference",
@@ -2277,6 +2375,36 @@
       "description": "Próxima edição da conferência de segurança do Vale do Paraíba.",
       "links": {
         "site": "https://hackavalley.com.br/"
+      }
+    },
+    {
+      "name": "SBSeg 2027",
+      "calendarLabel": "SBSeg",
+      "type": "conference",
+      "organizer": "institution",
+      "city": "Recife",
+      "state": "pe",
+      "lat": -8.0467,
+      "lon": -34.8771,
+      "startDate": "2027-08-30",
+      "endDate": "2027-09-03",
+      "description": "Simpósio Brasileiro de Cibersegurança, principal evento científico do Brasil na área."
+    },
+    {
+      "name": "Mind The Sec 2027",
+      "calendarLabel": "Mind The Sec",
+      "type": "conference",
+      "organizer": "company",
+      "city": "São Paulo",
+      "state": "sp",
+      "lat": -23.5329,
+      "lon": -46.6395,
+      "venue": "Transamerica Expo Center, Santo Amaro, São Paulo - SP",
+      "startDate": "2027-09-14",
+      "endDate": "2027-09-16",
+      "description": "O maior evento de cibersegurança da América Latina, agora parte do Black Hat.",
+      "links": {
+        "site": "https://www.mindthesec.com.br/"
       }
     },
     {
